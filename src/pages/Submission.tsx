@@ -138,6 +138,14 @@ export default function SubmissionGuidelines() {
               Click here to download LaTex Package
             </a>
             <a
+              href="https://drive.google.com/drive/folders/1sDGMGgxO77m_UC9nz2mTd19jqTzu-56U?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-fit flex flex-row items-center gap-3 px-4 sm:px-8 md:px-8 py-1 sm:py-2 md:py-4 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:backdrop-blur-0 hover:gap-5 backdrop-blur-[1.25rem] text-sm sm:text-base uppercase rounded-full border "
+            >
+              Click here to download PPT Presentation Template
+            </a>
+            <a
               href="https://www.ieee.org/conferences/publishing/templates.html"
               className="w-fit flex flex-row items-center gap-3 px-4 sm:px-8 md:px-8 py-1 sm:py-2 md:py-4 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:backdrop-blur-0 hover:gap-5 backdrop-blur-[1.25rem] text-sm sm:text-base uppercase rounded-full border "
             >
