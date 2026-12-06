@@ -66,7 +66,7 @@ const CallForPosters = () => {
                 <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 flex-shrink-0"></div>
                 <span>
                   Posters should be printed in <strong>A0 size</strong>. Refer to the{' '}
-                  <a href="https://drive.google.com/drive/folders/1Ynz3EHYLHO5EKd6hxUDJCjyFKT_9ytUl" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">
+                  <a href="https://drive.google.com/drive/folders/1Ynz3EHYLHO5EKd6hxUDJCjyFKT_9ytUl?usp=drive_link" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">
                     poster template
                   </a>{' '}
                   for formatting guidelines.
@@ -91,15 +91,22 @@ const CallForPosters = () => {
             >
               Poster Submission Link <ArrowRight size={20} />
             </a> */}
+            <a
+              href="https://forms.gle/Udm6xcsD7FeXPMWq5"
+              target="_blank"
+              className="w-fit flex flex-row items-center gap-3 px-8 py-3 bg-[#ccf2f4] hover:bg-[#b8eef1] text-gray-800 transition-all duration-300 hover:gap-5 text-lg font-medium rounded-full shadow-sm hover:shadow-md border border-[#a4ebf3]"
+            >
+              Poster Submission Link <ArrowRight size={20} />
+            </a>
 
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            {/*<div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
               <div className="w-fit flex flex-row items-center gap-3 px-8 py-3 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:gap-5 text-lg font-medium rounded-full border cursor-default">
                 Poster Submission Link <ArrowRight size={20} />
               </div>
               <span className="text-xl text-gray-800 italic font-medium">
                 To be announced soon
               </span>
-            </div>
+            </div>*/}
           </div>
         </div>
 
@@ -139,9 +146,9 @@ const CallForPosters = () => {
               </div> */}
               <div className="space-y-3">
                 {[
-                  { label: "Poster Submission Deadline", date: "10 Oct 2026", highlight: true },
-                  { label: "Poster Acceptance Notification", date: "20 Oct 2026" },
-                  { label: "Registration", date: "24 Oct 2026" },
+                  { label: "Poster Submission Deadline", date: "15 Dec 2026", highlight: true },
+                  { label: "Poster Acceptance Notification", date: "16 Dec 2026" },
+                  { label: "Registration", date: "17 Dec 2026" },
                   { label: "Conference Dates", date: "13 - 15 Jan 2027" },
                   { label: "Presentation Dates", date: "13 - 15 Jan 2027", highlight: true },
                 ].map((item, index) => (
