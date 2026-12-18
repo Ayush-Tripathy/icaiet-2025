@@ -10,6 +10,20 @@ interface Speaker {
 }
 
 const speakersData: Speaker[] = [
+  {
+    id: 7,
+    name: "Preet Yadav",
+    affiliation: "NXP",
+    title: "Head India Innovation Ecosystem",
+    image: "/s/Preet Yadav.jpg",
+  },
+  {
+    id: 8,
+    name: "Dr. Arif Ahmed Sekh",
+    affiliation: "UiT Norway",
+    image: "/s/arif ahmed.png",
+  },
+  
   // {
   //   id: 2,
   //   name: "Dr. Amitabha Bagchi",
@@ -72,7 +86,7 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
           </h3>
 
           {speaker.title && (
-            <p className="text-sm font-medium text-blue-600">{speaker.title}</p>
+            <p className="text-sm font-medium text-black">{speaker.title}</p>
           )}
 
           <p className="text-gray-600 text-sm leading-relaxed">
@@ -80,20 +94,20 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
           </p>
         </div>
 
-        <div className="mt-4 pt-4 border-t border-gray-100">
+        {/* <div className="mt-4 pt-4 border-t border-gray-100">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
               <div className="w-2 h-2 bg-green-400 rounded-full"></div>
               <span className="text-xs text-gray-500 font-medium">
                 Speaking
               </span>
-            </div>
+            </div> */}
 
             {/* <button className="text-blue-600 hover:text-blue-700 text-sm font-medium transition-colors duration-200">
               View Profile
             </button> */}
-          </div>
-        </div>
+          {/* </div>
+        </div> */}
       </div>
     </div>
   );
@@ -131,11 +145,11 @@ const SpeakersList: React.FC = () => {
 
         {/* Speakers Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-8">
-          {!speakersData.length && (
+          {/* {!speakersData.length && (
               <div>
                 <p>Coming Soon</p>
               </div>
-            )}
+            )} */}
           
           {speakersData.map((speaker) => (
             <SpeakerCard key={speaker.id} speaker={speaker} />
