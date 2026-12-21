@@ -11,19 +11,33 @@ interface Speaker {
 
 const speakersData: Speaker[] = [
   {
+    id: 8,
+    name: "Dr. Arif Ahmed Sekh",
+    title: "	Researcher",
+    affiliation: "UiT – The Arctic University of Norway",
+    image: "/s/arif ahmed.png",
+  },
+  {
+    id: 9,
+    name: "Dr. Bhawani Sankar Panda",
+    title: "Professor",
+    affiliation: "	Indian Institute of Technology Delhi",
+    image: "/s/BS_Panda.jpg",
+  },
+  {
     id: 7,
     name: "Preet Yadav",
-    affiliation: "NXP",
+    affiliation: "NXP Semiconductors, India",
     title: "Head India Innovation Ecosystem",
     image: "/s/Preet Yadav.jpg",
   },
   {
-    id: 8,
-    name: "Dr. Arif Ahmed Sekh",
-    affiliation: "UiT Norway",
-    image: "/s/arif ahmed.png",
+    id: 10,
+    name: "Dr. Santosh Kumar Nanda",
+    title: "Chief Executive Officer (CEO) & Chief Technology Officer (CTO)",
+    affiliation: "Emesys Software Solutions Pvt. Ltd.",
+    image: "/s/Dr. Santosh Kumar Nanda.jpg",
   },
-  
   // {
   //   id: 2,
   //   name: "Dr. Amitabha Bagchi",
@@ -89,7 +103,7 @@ const SpeakerCard: React.FC<{ speaker: Speaker }> = ({ speaker }) => {
             <p className="text-sm font-medium text-black">{speaker.title}</p>
           )}
 
-          <p className="text-gray-600 text-sm leading-relaxed">
+          <p className="black-600 text-sm leading-relaxed">
             {speaker.affiliation}
           </p>
         </div>
