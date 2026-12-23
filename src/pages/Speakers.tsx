@@ -25,6 +25,13 @@ const speakersData: Speaker[] = [
     image: "/s/BS_Panda.jpg",
   },
   {
+    id: 11,
+    name: "Dr. Debabrata Das",
+    title: "Director",
+    affiliation: "IIIT-Bangalore",
+    image: "/s/Debabrata Das.png",
+  },
+  {
     id: 7,
     name: "Preet Yadav",
     affiliation: "NXP Semiconductors, India",
