@@ -8,15 +8,17 @@ const SponsorshipTierCard = ({ tier }: { tier: Partial<SponsorshipTier> }) => {
   return (
     <>
       {tier.title ? (
-        <div className="relative p-8 text-left border border-gray-200 rounded-2xl shadow-sm flex flex-col">
-          <div className="flex-1">
-            <h3 className="text-xl font-semibold ">{tier.title}</h3>
-            <p className="mt-4 flex items-baseline ">
+        <div className="relative text-left bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden flex flex-col">
+          <div className="bg-blue-500 text-white p-8 border-b-4 border-blue-700">
+            <h3 className="text-xl font-semibold">{tier.title}</h3>
+            <p className="mt-4 flex items-baseline">
               <span className="text-5xl font-extrabold tracking-tight">
                 {tier.price}
               </span>
             </p>
-            <p className="mt-6 "> Benefits include:</p>
+          </div>
+          <div className="p-8 flex-1">
+            <p>Benefits include:</p>
             <ul role="list" className="mt-6 space-y-6">
               {tier.features?.map((feature: string, idx) => (
                 <li className="flex" key={idx}>

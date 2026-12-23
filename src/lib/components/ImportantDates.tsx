@@ -31,7 +31,7 @@ const ImportantDates = ({ withHeader = true }: { withHeader?: boolean }) => {
                 31 July 2026
               </span>
               <br />
-              <span>
+              <span className="line-through">
                 20 September 2026 (Phase 2)
               </span>
             </TableCell>
@@ -48,13 +48,13 @@ const ImportantDates = ({ withHeader = true }: { withHeader?: boolean }) => {
               <span>
                 14 May 2025 (2<sup>nd</sup> phase acceptance)
               </span> */}
-              <span>
+              <span className="line-through">
                 30 August 2026 (Phase 1)
               </span>
               <br />
               
               <br />
-              <span>
+              <span className="line-through">
                 10 October 2026 (Phase 2)
               </span>
             </TableCell>
@@ -64,11 +64,11 @@ const ImportantDates = ({ withHeader = true }: { withHeader?: boolean }) => {
               Camera ready Version submission
             </TableCell>
             <TableCell className="text-right whitespace-nowrap">
-              <span>
+              <span className="line-through">
                 15 September 2026 (Phase 1)
               </span>
               <br />
-              <span>
+              <span className="line-through">
                 15 October 2026 (Phase 2)
               </span>
               
@@ -79,11 +79,11 @@ const ImportantDates = ({ withHeader = true }: { withHeader?: boolean }) => {
               Early-Bird Registration
             </TableCell>
             <TableCell className="text-right whitespace-nowrap">
-              <span>
+              <span className="line-through">
                 25 September 2026 (Phase 1)
               </span>
               <br />
-              <span>
+              <span className="line-through">
                 15 October 2026 (Phase 2)
               </span>
             </TableCell>

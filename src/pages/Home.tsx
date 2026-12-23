@@ -206,6 +206,8 @@ const Home = () => {
           <a
             // href="https://cmt3.research.microsoft.com/ICAIET2025"
             href="https://cmt3.research.microsoft.com/ICAIET2027"
+            target="_blank"
+            rel="noopener noreferrer"
            // onClick={(e) => e.preventDefault()}
             className="w-full whitespace-nowrap flex flex-row items-center gap-3 px-16 py-4 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:backdrop-blur-0 hover:gap-5 backdrop-blur-[1.25rem] text-lg uppercase rounded-full border cursor-default"
           >

@@ -147,6 +147,8 @@ export default function SubmissionGuidelines() {
             </a>
             <a
               href="https://www.ieee.org/conferences/publishing/templates.html"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-fit flex flex-row items-center gap-3 px-4 sm:px-8 md:px-8 py-1 sm:py-2 md:py-4 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:backdrop-blur-0 hover:gap-5 backdrop-blur-[1.25rem] text-sm sm:text-base uppercase rounded-full border "
             >
               For more on Templates :<ArrowRight size={24} />
@@ -169,6 +171,8 @@ export default function SubmissionGuidelines() {
           </a>*/}
           <a
             href="https://cmt3.research.microsoft.com/ICAIET2027"
+            target="_blank"
+            rel="noopener noreferrer"
             className="w-fit flex flex-row items-center gap-3 px-4 sm:px-8 md:px-8 py-1 sm:py-2 md:py-4 bg-[#ccf2f4] border-[#a4ebf3] transition-all duration-300 hover:backdrop-blur-0 hover:gap-5 backdrop-blur-[1.25rem] text-sm sm:text-base uppercase rounded-full border "
           >
             Click here to submit
