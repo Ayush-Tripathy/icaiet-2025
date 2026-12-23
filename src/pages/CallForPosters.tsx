@@ -148,9 +148,9 @@ const CallForPosters = () => {
               </div> */}
               <div className="space-y-3">
                 {[
-                  { label: "Poster Submission Deadline", date: "15 Dec 2026", highlight: true, strikethrough: true },
-                  { label: "Poster Acceptance Notification", date: "16 Dec 2026", strikethrough: true },
-                  { label: "Registration", date: "17 Dec 2026", strikethrough: true },
+                  { label: "Poster Submission Deadline", date: "31 Dec 2026", highlight: true },
+                  { label: "Poster Acceptance Notification", date: "1 Jan 2027" },
+                  { label: "Registration", date: "2 Jan 2027" },
                   { label: "Conference Dates", date: "13 - 15 Jan 2027" },
                   { label: "Presentation Dates", date: "13 - 15 Jan 2027", highlight: true },
                 ].map((item, index) => (
@@ -159,7 +159,7 @@ const CallForPosters = () => {
                     className={`p-3 rounded-lg text-center ${item.highlight ? "bg-blue-50 border border-blue-200" : "bg-gray-50"}`}
                   >
                     <div className="text-xs font-medium text-gray-600 mb-1">{item.label}</div>
-                    <div className={`text-sm font-bold ${item.highlight ? "text-blue-600" : "text-gray-900"} ${item.strikethrough ? "line-through" : ""}`}>
+                    <div className={`text-sm font-bold ${item.highlight ? "text-blue-600" : "text-gray-900"}`}>
                       {item.date}
                     </div>
                   </div>
